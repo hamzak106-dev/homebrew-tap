@@ -2,7 +2,8 @@ cask "active-hours" do
   version "0.1.4"
   sha256 "d71270aa1c096556d703dfe0e0ab4fdbbebfa77ff28260e8d27bf432ed5cbbd0"
 
-  url "https://github.com/hamzak106-dev/homebrew-tap/releases/download/active-hours-#{version}/ActiveHours-#{version}-universal.dmg"
+  url "https://github.com/hamzak106-dev/homebrew-tap/releases/download/active-hours-#{version}/ActiveHours-#{version}-universal.dmg",
+      verified: "github.com/hamzak106-dev/homebrew-tap/"
   name "Active Hours"
   desc "Transparent work activity tracking for teams"
   homepage "https://activehours.bitandbytes.net/"
